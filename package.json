@@ -64,22 +64,22 @@
       }
     },
     "eslint": {
-      "minimatch": "^10.2.6"
+      "minimatch": "^11.0.0"
     },
     "@eslint/config-array": {
-      "minimatch": "^10.2.6"
+      "minimatch": "^11.0.0"
     },
     "@eslint/eslintrc": {
-      "minimatch": "^10.2.6"
+      "minimatch": "^11.0.0"
     },
     "eslint-plugin-import": {
-      "minimatch": "^10.2.6"
+      "minimatch": "^11.0.0"
     },
     "eslint-plugin-jsx-a11y": {
-      "minimatch": "^10.2.6"
+      "minimatch": "^11.0.0"
     },
     "eslint-plugin-react": {
-      "minimatch": "^10.2.6"
+      "minimatch": "^11.0.0"
     }
   }
 }
