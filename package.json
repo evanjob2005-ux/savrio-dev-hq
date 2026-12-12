@@ -60,7 +60,7 @@
     },
     "trigger.dev": {
       "giget": {
-        "tar": "^7.5.13"
+        "tar": "^8.0.0"
       }
     },
     "eslint": {
